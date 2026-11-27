@@ -4,7 +4,7 @@ The built web version of Doughdog, published with GitHub Pages at
 https://neiva603.github.io/doughdog-beta/
 
 This repository holds only the compiled app, not the source code.
-Built from Neiva603/pawket, commit `8b91dbc` (store build: no Plus, no developer tools).
+Built from Neiva603/pawket, commit `6af6eb2` (store build: no Plus, no developer tools).
 
 ## Install on an iPhone
 Open the link in **Safari**, tap Share, then **Add to Home Screen**.
