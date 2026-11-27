@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help and contact · Doughdog</title>
+<link rel="icon" href="../favicon.svg">
+<style>
+  :root { --bg:#FAF5EE; --card:#FFFFFF; --ink:#2B211A; --muted:#6F6155; --line:#EDE4D8; --accent:#B8641C; color-scheme: light }
+  @media (prefers-color-scheme: dark) { :root { --bg:#15110E; --card:#211B16; --ink:#F4ECE3; --muted:#ABA093; --line:#3A3029; --accent:#F3B57E; color-scheme: dark } }
+  * { box-sizing: border-box }
+  body { margin:0; background:var(--bg); color:var(--ink); font: 16px/1.6 ui-rounded, -apple-system, "Segoe UI", system-ui, sans-serif;
+         padding: max(24px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 48px max(16px, env(safe-area-inset-left)) }
+  main { max-width: 42rem; margin: 0 auto }
+  header { display:flex; align-items:center; gap:12px; margin-bottom:8px }
+  header img { width:44px; height:44px; border-radius:12px }
+  header a { color:inherit; text-decoration:none; font-weight:800; font-size:18px }
+  h1 { font-size: 30px; line-height:1.15; margin: 20px 0 4px; letter-spacing:-.01em; text-wrap: balance }
+  h2 { font-size: 19px; margin: 32px 0 6px }
+  .updated { color: var(--muted); margin:0 0 20px }
+  .summary { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 20px }
+  .summary p { margin:.3em 0 }
+  a { color: var(--accent) }
+  ul { padding-left: 1.2em }
+  li { margin: .3em 0 }
+  nav { margin-top: 40px; padding-top: 16px; border-top:1px solid var(--line); display:flex; gap:18px; flex-wrap:wrap; color:var(--muted) }
+  details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 16px; margin:10px 0 }
+  summary { font-weight:700; cursor:pointer }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="../icon-192.png" alt=""><a href="../">Doughdog</a></header>
+  <h1>Help and contact</h1>
+<p class="updated">Questions, problems or ideas: write to <a href="mailto:thepawfect.benji@gmail.com">thepawfect.benji@gmail.com</a>. We usually reply within two working days.</p>
+
+<h2>Common questions</h2>
+<details><summary>How do I keep my data safe when I change phones?</summary>
+<p>Open <em>Settings &gt; Save a backup</em> and save the file somewhere safe, such as iCloud Drive or Google Drive. On the new phone, open <em>Settings &gt; Restore from a backup</em> and choose that file.</p></details>
+<details><summary>Why can't you recover my data?</summary>
+<p>Doughdog has no accounts and no servers: your data only ever exists on your phone and in backups you make. That keeps it private, but it also means we have no copy.</p></details>
+<details><summary>How do I log something quickly?</summary>
+<p>On Home, type it in the <em>Quick add</em> box, for example "4,50 coffee", and press <em>Log</em>. Doughdog picks the category and learns from how you file things.</p></details>
+<details><summary>My reminder didn't arrive</summary>
+<p>Check that notifications are allowed for Doughdog in your phone's settings and that the reminder is on in <em>Settings &gt; Daily reminder</em>. Reminders are skipped on days you have already logged. In the web version, reminders only show while the app is open.</p></details>
+<details><summary>How do fixed expenses work?</summary>
+<p>Add rent, subscriptions or your salary in <em>Money &gt; Fixed expenses</em>. They log themselves on their day, even if you open the app later. They don't earn coins: coins are for the things you log yourself.</p></details>
+<details><summary>What is a rest day?</summary>
+<p>A rest day keeps your streak alive if you miss a day. You start with one and earn more at streak milestones.</p></details>
+<details><summary>How do I delete everything?</summary>
+<p><em>Settings &gt; Reset all data</em> erases everything on this phone. Deleting the app does the same.</p></details>
+
+<h2>Contact</h2>
+<p>Inês Cunha · <a href="mailto:thepawfect.benji@gmail.com">thepawfect.benji@gmail.com</a></p>
+
+  <nav><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="support.html">Help and contact</a></nav>
+</main>
+</body>
+</html>
